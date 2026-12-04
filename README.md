@@ -255,6 +255,7 @@ Built with Python, TensorFlow, Keras, and Streamlit.
 [Live Demo](https://aerial-object-classification743442.streamlit.app/) · [GitHub Repository](https://github.com/mrigankadas743442-cpu/Aerial-Object-Classification)
 
 </div>
+
 ## 👨‍💻 Author
 
 **Mriganka Das**

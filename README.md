@@ -12,8 +12,7 @@
 [![Status](https://img.shields.io/badge/Status-Deployed-success)](https://aerial-object-classification743442.streamlit.app/)
 
 **[🚀 Launch Live Application](https://aerial-object-classification743442.streamlit.app/)**
-&nbsp; | &nbsp;
-**[📂 View Source Code](https://github.com/mrigankadas743442-cpu/Aerial-Object-Classification)**
+
 
 </div>
 
